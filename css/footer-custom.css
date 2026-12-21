@@ -1,0 +1,46 @@
+/* ========================================================
+   Footer 底栏专属样式修复
+   文件路径：source/css/footer-custom.css
+   影响范围：仅 #footer，不污染页面其他组件
+   修复内容：去除默认亮蓝色(#1e90ff)背景，自动适配亮/暗模式
+   ======================================================== */
+
+/* 1. 背景 + 分隔线
+      background-color：用主题全局背景色替换刺眼亮蓝
+        —— 亮色模式 #fff / 暗色模式 #0d0d0d，随系统自动切换
+      border-top：与正文区之间一条细分割线，让底栏自然过渡 */
+#footer {
+  background-color: var(--global-bg);
+  border-top: 1px solid var(--card-bg);
+}
+
+/* 2. 文字颜色
+      覆盖主题默认的浅灰文字（亮色模式下会看不清），
+      改用 --font-color：亮=深灰 / 暗=浅白，自动适配两种模式 */
+#footer,
+#footer .footer-copyright,
+#footer .footer_custom_text {
+  color: var(--font-color);
+}
+
+/* 3. 链接颜色
+      默认与正文文字同色，hover 时才显示主题蓝作为强调 */
+#footer a {
+  color: var(--font-color);
+}
+
+#footer a:hover {
+  color: #1e90ff; /* 仅链接悬停的强调色，不会刺眼 */
+}
+
+/* 4. 暗色模式微调：分割线用更柔和的浅色细线 */
+[data-theme='dark'] #footer {
+  border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+/* 5. 隐藏底栏的「框架 Hexo x.x.x | 主题 Butterfly x.x.x」信息
+      !important + 高优先级：确保不受任何其他规则影响，绝对隐藏 */
+#footer .footer-copyright .framework-info,
+#footer .framework-info {
+  display: none !important;
+}
