@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://autumn990.github.io/2023/10/05/html-css/</loc>
+    
+    <lastmod>2026-12-21</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://autumn990.github.io/2023/10/04/my-first-tech-blog/</loc>
+    
+    <lastmod>2026-12-21</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://autumn990.github.io/2024/06/26/xuecheng-online-part4/</loc>
     
     <lastmod>2026-12-21</lastmod>
@@ -749,24 +767,6 @@
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/2023/10/04/html-css/</loc>
-    
-    <lastmod>2026-12-21</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://autumn990.github.io/2026/08/01/my-first-tech-blog/</loc>
-    
-    <lastmod>2026-12-21</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://autumn990.github.io/2025/07/31/fastapi/</loc>
     
     <lastmod>2026-12-21</lastmod>
@@ -848,14 +848,21 @@
 
   
   <url>
-    <loc>https://autumn990.github.io/tags/HTML/</loc>
+    <loc>https://autumn990.github.io/tags/Java%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/CSS/</loc>
+    <loc>https://autumn990.github.io/tags/AI%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://autumn990.github.io/tags/%E5%BC%80%E7%AF%87/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -869,6 +876,13 @@
   </url>
   
   <url>
+    <loc>https://autumn990.github.io/tags/%E5%B8%B8%E7%94%A8%E7%B1%BB/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://autumn990.github.io/tags/%E5%A4%9A%E7%BA%BF%E7%A8%8B/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -876,7 +890,14 @@
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/%E5%B8%B8%E7%94%A8%E7%B1%BB/</loc>
+    <loc>https://autumn990.github.io/tags/HTML/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://autumn990.github.io/tags/CSS/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -897,7 +918,7 @@
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/IO%E6%B5%81/</loc>
+    <loc>https://autumn990.github.io/tags/MySQL/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -911,7 +932,7 @@
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/MySQL/</loc>
+    <loc>https://autumn990.github.io/tags/IO%E6%B5%81/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -925,13 +946,6 @@
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/Maven/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://autumn990.github.io/tags/JavaWeb/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -939,7 +953,28 @@
   </url>
   
   <url>
+    <loc>https://autumn990.github.io/tags/Maven/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://autumn990.github.io/tags/MyBatis/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://autumn990.github.io/tags/%E5%89%8D%E7%AB%AF/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://autumn990.github.io/tags/JavaScript/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -967,14 +1002,14 @@
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/%E5%89%8D%E7%AB%AF/</loc>
+    <loc>https://autumn990.github.io/tags/JDBC/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/JavaScript/</loc>
+    <loc>https://autumn990.github.io/tags/JSP/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -989,20 +1024,6 @@
   
   <url>
     <loc>https://autumn990.github.io/tags/Element/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://autumn990.github.io/tags/JDBC/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://autumn990.github.io/tags/JSP/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1030,13 +1051,6 @@
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/SpringMVC/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://autumn990.github.io/tags/SSM/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -1045,6 +1059,13 @@
   
   <url>
     <loc>https://autumn990.github.io/tags/Spring/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://autumn990.github.io/tags/SpringMVC/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1065,13 +1086,6 @@
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/Linux/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://autumn990.github.io/tags/SpringBoot/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -1080,6 +1094,13 @@
   
   <url>
     <loc>https://autumn990.github.io/tags/%E8%85%BE%E8%AE%AF%E4%BA%91/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://autumn990.github.io/tags/Linux/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1107,20 +1128,6 @@
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/lambda/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://autumn990.github.io/tags/stream/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://autumn990.github.io/tags/Spring-Cache/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -1129,6 +1136,13 @@
   
   <url>
     <loc>https://autumn990.github.io/tags/Nginx/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://autumn990.github.io/tags/Docker/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1156,14 +1170,21 @@
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/Docker/</loc>
+    <loc>https://autumn990.github.io/tags/SpringCloud/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/SpringCloud/</loc>
+    <loc>https://autumn990.github.io/tags/lambda/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://autumn990.github.io/tags/stream/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1177,14 +1198,14 @@
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/xxl-job/</loc>
+    <loc>https://autumn990.github.io/tags/SpringSecurity/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/SpringSecurity/</loc>
+    <loc>https://autumn990.github.io/tags/xxl-job/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1205,13 +1226,6 @@
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/tags/ChatGPT/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://autumn990.github.io/tags/ELK/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -1220,6 +1234,13 @@
   
   <url>
     <loc>https://autumn990.github.io/tags/%E6%95%B0%E6%8D%AE%E5%BA%93/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://autumn990.github.io/tags/ChatGPT/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1268,6 +1289,13 @@
   </url>
   
   <url>
+    <loc>https://autumn990.github.io/tags/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://autumn990.github.io/tags/LRU/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -1282,7 +1310,28 @@
   </url>
   
   <url>
+    <loc>https://autumn990.github.io/tags/JUC/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://autumn990.github.io/tags/Navicat/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://autumn990.github.io/tags/FastAPI/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://autumn990.github.io/tags/LangChain/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1309,59 +1358,10 @@
     <priority>0.2</priority>
   </url>
   
-  <url>
-    <loc>https://autumn990.github.io/tags/FastAPI/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://autumn990.github.io/tags/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://autumn990.github.io/tags/Java%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://autumn990.github.io/tags/AI%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://autumn990.github.io/tags/%E5%BC%80%E7%AF%87/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://autumn990.github.io/tags/LangChain/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://autumn990.github.io/tags/JUC/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
 
   
   <url>
-    <loc>https://autumn990.github.io/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/</loc>
+    <loc>https://autumn990.github.io/categories/%E9%9A%8F%E7%AC%94/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1369,6 +1369,13 @@
   
   <url>
     <loc>https://autumn990.github.io/categories/Java/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://autumn990.github.io/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1396,14 +1403,14 @@
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/categories/Redis/</loc>
+    <loc>https://autumn990.github.io/categories/%E5%AE%9E%E6%88%98%E9%A1%B9%E7%9B%AE/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://autumn990.github.io/categories/%E5%AE%9E%E6%88%98%E9%A1%B9%E7%9B%AE/</loc>
+    <loc>https://autumn990.github.io/categories/Redis/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1432,13 +1439,6 @@
   
   <url>
     <loc>https://autumn990.github.io/categories/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://autumn990.github.io/categories/%E9%9A%8F%E7%AC%94/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
